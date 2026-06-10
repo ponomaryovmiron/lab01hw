@@ -1,0 +1,18 @@
+Boost static libraries:
+total 4.9M
+-rw-rw-r-- 1 vboxuser vboxuser 457K Jun 10 10:01 libboost_filesystem.a
+-rw-rw-r-- 1 vboxuser vboxuser 1.7M Jun 10 10:01 libboost_program_options.a
+-rw-rw-r-- 1 vboxuser vboxuser 2.8M Jun 10 10:01 libboost_regex.a
+-rw-rw-r-- 1 vboxuser vboxuser 1.5K Jun 10 10:01 libboost_system.a
+
+Disk usage of each file:
+460K	/home/vboxuser/boost-libs/libboost_filesystem.a
+1.7M	/home/vboxuser/boost-libs/libboost_program_options.a
+2.8M	/home/vboxuser/boost-libs/libboost_regex.a
+4.0K	/home/vboxuser/boost-libs/libboost_system.a
+
+Top 10 biggest files:
+2.8M	/home/vboxuser/boost-libs/libboost_regex.a
+1.7M	/home/vboxuser/boost-libs/libboost_program_options.a
+460K	/home/vboxuser/boost-libs/libboost_filesystem.a
+4.0K	/home/vboxuser/boost-libs/libboost_system.a
